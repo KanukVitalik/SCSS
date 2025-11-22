@@ -1,0 +1,132 @@
+@mixin font($el1, $el2, $el3, $el4) {
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size: $el4;
+    line-height: 100%;
+}
+
+.sec1-wrap {
+    h1 {
+        @include font("Inter", 500, Medium, 100px);
+        background: linear-gradient(to right, #ffffff, black, black);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+
+        margin-top: 112px;
+        margin-left: 88px;
+        margin-bottom: 38px;
+    }
+
+    .form {
+        border-radius: 100px;
+        margin-left: 88px;
+
+        width: 500px;
+        height: 74px;
+        border: 1px solid #FFFFFFB2;
+
+        button {
+
+            margin-top: 10px;
+            margin-left: 10px;
+            margin-right: 40px;
+
+            width: 248px;
+            height: 54px;
+            background-color: #4F7744;
+            border-radius: 90px 10px 10px 90px;
+            border: none;
+
+            @include font("Inter", 400, Regular, 30px);
+            color: #FFFFFF;
+
+            .img1 {
+                margin-right: 20px;
+            }
+
+            .img2 {
+                margin-left: 20px;
+            }
+        }
+
+        p {
+            @include font("Inter", 300, Light, 30px);
+            color: #FFFFFF;
+            margin-top: 19px;
+        }
+
+        .img3 {
+            width: 22px;
+            height: 22px;
+            margin-top: 26px;
+            margin-right: 7px;
+        }
+    }
+
+    .foot {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(5px);
+        height: 221px;
+        border-radius: 68px 68px 0px 0px;
+        margin-top: 210px;
+
+        .box {
+
+            padding-top: 35px;
+            padding-left: 46px;
+            padding-bottom: 25px;
+
+            h3 {
+                @include font("Inter", 500, Medium, 24px);
+                color: #FFFFFF;
+                margin-left: 10px;
+                margin-top: 20px;
+            }
+
+            button {
+                border: none;
+                width: 124px;
+                height: 32px;
+                border-radius: 5px;
+                background-color: #545656;
+                box-shadow: 0 8px 4px rgba(0, 0, 0, 0.25);
+
+                @include font("Inter", 500, Medium, 16px);
+                color: #BEC0C0;
+                margin-left: 10px;
+                margin-top: 24px;
+            }
+        }
+
+        .box1 {
+
+            padding-top: 35px;
+            padding-left: 93px;
+            padding-bottom: 25px;
+
+            h3 {
+                @include font("Inter", 500, Medium, 24px);
+                color: #FFFFFF;
+                margin-left: 10px;
+                margin-top: 20px;
+            }
+
+            button {
+                border: none;
+                width: 124px;
+                height: 32px;
+                border-radius: 5px;
+                background-color: #545656;
+                box-shadow: 0 8px 4px rgba(0, 0, 0, 0.25);
+
+                @include font("Inter", 500, Medium, 16px);
+                color: #BEC0C0;
+                margin-left: 10px;
+                margin-top: 24px;
+            }
+        }
+    }
+}

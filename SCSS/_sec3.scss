@@ -1,0 +1,68 @@
+@mixin font($el1, $el2, $el3, $el4, $el5) {
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size: $el4;
+    color: $el5;
+    line-height: 100%;
+}
+
+
+.sec3-wrap {
+    flex-direction: column;
+    align-items: center;
+
+    height: 556px;
+    background-image: url(/images/Frame\ 37.jpg);
+
+    h3 {
+        @include font("Inter", 600, Bold, 24px, #FFFFFFB2);
+        padding-top: 38px;
+        margin-bottom: 22px;
+    }
+
+    button {
+        width: 184px;
+        height: 54px;
+        background-color: #4F7744;
+        border-radius: 121px;
+
+        @include font("Inter", 500, Medium, 24px, #FFFFFF);
+        border: none;
+        margin-top: 22px;
+    }
+
+    .box {
+        margin-left: 34px;
+        flex-direction: column;
+        width: 244px;
+        height: 370px;
+        border-radius: 36px;
+
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(5px);
+
+        .img1 {
+            padding: 42px 0 0 24px;
+        }
+
+        p {
+            @include font("Inter", 600, Bold, 20px, #D4D4D4);
+            padding-left: 24px;
+        }
+
+        .prize {
+            padding-top: 5px;
+            padding-left: 40px;
+
+            img {
+                padding-left: 30px;
+                padding-top: 10px;
+            }
+        }
+
+        .text1 {
+            padding-top: 5px;
+        }
+    }
+}

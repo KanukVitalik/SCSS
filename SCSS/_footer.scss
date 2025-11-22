@@ -1,0 +1,33 @@
+@mixin font($el1, $el2, $el3, $el4, $el5) {
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size: $el4;
+    color: $el5;
+    line-height: 100%;
+}
+
+.footer-wrap {
+    justify-content: center;
+    align-items: center;
+
+    height: 162px;
+    background-image: url(/images/Frame\ 37.jpg);
+
+    .footer-link {
+        @include font("Inter", 400, Regular, 18px, #FFFFFFB2);
+        margin-right: 30px;
+    }
+
+    p {
+        @include font("Inter", 400, Regular, 18px, rgba(255, 255, 255, 0.7));
+    }
+
+    ul {
+        margin-right: 270px;
+        margin-left: 300px;
+        margin-bottom: 40px;
+    }
+
+
+}

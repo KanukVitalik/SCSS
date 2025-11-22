@@ -1,0 +1,111 @@
+@mixin font($el1, $el2, $el3, $el4, $el5) {
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size: $el4;
+    color: $el5;
+    line-height: 100%;
+}
+
+.sec6-wrap {
+    height: 366px;
+    background: linear-gradient(to right, rgba(26, 29, 32, 1), rgba(66, 69, 71, 1));
+
+    .text1 {
+
+        padding: 80px 0 0 358px;
+
+        h2 {
+            @include font("Inter", 600, Bold, 32px, none);
+            background: linear-gradient(to right,
+
+                    rgba(255, 255, 255, 1) 0%,
+                    grey 40%,
+                    rgba(153, 153, 153, 0.2) 100%);
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+
+            margin-bottom: 40px;
+        }
+
+        .form {
+            position: relative;
+
+            .inp1 {
+                width: 398px;
+                height: 46px;
+                border: 1px solid white;
+                border-radius: 24px;
+                margin-top: 20px;
+
+                input {
+                    width: 378px;
+                    height: 27px;
+                    border-radius: 90px;
+                    background-color: rgba(184, 110, 59, 1);
+                    border: none;
+                    margin-top: 8px;
+                    margin-left: 9px;
+                }
+
+                ::placeholder {
+                    @include font("Inter", 500, Medium, 16px, white);
+                    padding-left: 19px;
+                }
+            }
+
+            .inp2 {
+                width: 398px;
+                height: 46px;
+                border: 1px solid white;
+                border-radius: 24px;
+                margin-top: 20px;
+
+                input {
+                    width: 378px;
+                    height: 27px;
+                    border-radius: 90px;
+                    background-color: rgba(79, 119, 68, 1);
+                    border: none;
+                    margin-top: 8px;
+                    margin-left: 9px;
+                }
+
+                ::placeholder {
+                    @include font("Inter", 500, Medium, 16px, white);
+                    padding-left: 19px;
+                }
+
+                img {
+                    width: 14px;
+                    height: 13px;
+                    position: absolute;
+                    left: 360px;
+                    top: 80px;
+                }
+            }
+        }
+    }
+
+    .text2 {
+        margin-top: 110px;
+        margin-left: 116px;
+
+        p {
+            @include font("Inter", 600, Bold, 20px, none);
+            background: linear-gradient(to right,
+
+                    rgba(255, 255, 255, 1) 0%,
+                    grey 40%,
+                    rgba(153, 153, 153, 0.2) 100%);
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 40px;
+
+        }
+    }
+}

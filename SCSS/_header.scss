@@ -1,0 +1,39 @@
+@mixin font($el1, $el2, $el3, $el4, $el5) {
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size: $el4;
+    color: $el5;
+    line-height: 100%;
+}
+
+.header-wrap {
+    height: 130px;
+
+    .header-link {
+        @include font("Inder", 400, Regular, 18px, #FFFFFFB2);
+        margin-right: 30px;
+    }
+
+    .logo {
+        margin-top: 21px;
+        margin-left: 266px;
+    }
+
+    .btn {
+        margin-left: 533px;
+        margin-top: 48px;
+
+        img {
+            width: 20px;
+            height: 16px;
+        }
+
+        p {
+            @include font("Inter", 500, Medium, 18px, #FFFFFFB2);
+            opacity: 95%;
+            margin-left: 25px;
+        }
+    }
+
+}

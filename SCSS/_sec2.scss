@@ -1,0 +1,47 @@
+@mixin font($el1, $el2, $el3, $el4, $el5) {
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size: $el4;
+    color: $el5;
+    line-height: 100%;
+}
+
+
+.sec2-wrap {
+    height: 763px;
+    background: linear-gradient(to bottom,
+            #18191E 0%,
+            #282C2F 50%,
+            #18191E 100%);
+
+    .text {
+        margin-left: 128px;
+
+        h6 {
+            @include font("Inter", 600, Bold, 12px, #FFFFFFB2);
+            padding-top: 229px;
+            margin-bottom: 22px;
+        }
+
+        h3 {
+            @include font("Inter", 500, Medium, 40px, #D7AD91);
+            margin-bottom: 22px;
+        }
+
+        p {
+            @include font("Inter", 400, Regular, 20px, #FFFFFFB2);
+            margin-bottom: 25px;
+        }
+
+        h5 {
+            @include font("Inter", 400, Regular, 14px, #8C8D8F);
+            margin-top: 22px;
+        }
+    }
+
+    img {
+        margin-left: 309px;
+    }
+
+}
